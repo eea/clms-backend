@@ -1,6 +1,15 @@
 # Changelog
 
 
+## [6.1.6-3](https://github.com/eea/clms-backend/releases/tag/6.1.6-3) - 2026-12-15T14:33:08Z
+
+### Internal
+
+- ci(jenkins): build, test and push clms-backend image to Docker Hub from Jenkins
+
+On master push eeacms/clms-backend:latest, on tag builds push the git tag,
+only after the tests pass. - [valentinab25 -  [`6734631`](https://github.com/eea/clms-backend/commit/6734631cd4fd60f463053655d9f639d8bd75fbfb)]
+
 ## [6.0.15-164](https://github.com/eea/clms-backend/releases/tag/6.0.15-164) - 2026-08-11T23:26:38Z
 
 ### Dependency updates
