@@ -1,0 +1,17 @@
+# Only what is specific to this repository. The shared EEA rules come from
+# https://github.com/eea/github-actions/tree/main/betterleaks
+title = "clms-backend Betterleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Old VS Code file holding only a PYTHONPATH"
+condition = "AND"
+paths = [
+  '''(^|/)develop/\.vscode/\.env$''',
+]
+regexTarget = "match"
+regexes = [
+  '''^PYTHONPATH=''',
+]
