@@ -1,6 +1,12 @@
 # Changelog
 
 
+## [6.1.7-2](https://github.com/eea/clms-backend/releases/tag/6.1.7-2) - 2026-12-23T01:28:38Z
+
+### Internal
+
+- ci(betterleaks): use the shared EEA action and add a weekly history audit - [valentinab25 -  [`bc43fdf`](https://github.com/eea/clms-backend/commit/bc43fdfdea7d9e29551646cec05c237c4cf0e987)]
+
 ## [6.1.6-3](https://github.com/eea/clms-backend/releases/tag/6.1.6-3) - 2026-12-15T14:33:08Z
 
 ### Internal
